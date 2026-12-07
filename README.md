@@ -36,6 +36,7 @@ This list was initially seeded by many of the links found on [this great reddit 
 * [Most Likely To](https://mostlikelyto.app/) - (3+) The wild party game for adults. Draw a card, vote on the count of three, and hilarity follows.
 * [King's Cup](https://psycatgames.com/app/kings-cup/) - (4-12) One of the most famous drinking games with cards. Play online with friends.
 * [Would you rather?](https://psycatgames.com/app/would-you-rather/) - (2+) The game of hard decisions. Enjoy challenging and hilarious dilemmas together with friends.
+* [HiddenO](https://www.hiddeno.com/en) - (3-12) Answer O (yes) or X (no), then guess the group’s total number of O answers, including your own. The host shares a room link. No sign-up for the basic game.
 
 ## Social Deduction Games
 
