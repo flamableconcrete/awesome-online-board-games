@@ -87,6 +87,7 @@ This list was initially seeded by many of the links found on [this great reddit 
 * [Liar's Dice (funnode)](https://www.funnode.com) - (2-10) Join game via lobby, don't have to sign up.
 * [Codenames](https://codenames.game) - (4+) The official site. Share link, no sign up involved.
 * [Hanabi](https://hanab.live) - (2-5) Sign up and join game from lobby. Simply laid out.
+* [Pinholm](https://tavernly.io/pinholm?utm_source=GitHub) - (2-5) Co-op deduction: name a teammate's number and set the pins as one team. Share link, no sign up involved.
 * [Skull](https://skull.games) - (3-6) Just enter room, no sign up involved.
 
 ## Economic Games
