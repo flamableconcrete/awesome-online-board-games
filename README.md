@@ -100,6 +100,7 @@ This list was initially seeded by many of the links found on [this great reddit 
     * Indonesia
     * The Great Zimbabwe
 * [LlamaBerry](https://llamaberry.com) - (1+) Strategically purchase berry fields to grow the most productive farm. Hire llamas for offensive or defensive moves, and watch out for Grump Llama. Good for groups.
+* [Parley](https://parley.ing/) - (2-6) Free-to-play settle-and-trade board game on a hex map. Build settlements, cities and roads, trade resources with friends, and fill empty seats with computer players. Plays in the browser with no sign-up.
 
 ## Contributing
 
