@@ -8,6 +8,7 @@ This list was initially seeded by many of the links found on [this great reddit 
 - [Drawing Games](#drawing-games)
 - [Deduction Games](#deduction-games)
 - [Economic Games](#economic-games)
+- [Classic & Abstract Strategy Games](#classic--abstract-strategy-games)
 - [Contributing](#contributing)
 
 - - -
@@ -100,6 +101,12 @@ This list was initially seeded by many of the links found on [this great reddit 
     * Indonesia
     * The Great Zimbabwe
 * [LlamaBerry](https://llamaberry.com) - (1+) Strategically purchase berry fields to grow the most productive farm. Hire llamas for offensive or defensive moves, and watch out for Grump Llama. Good for groups.
+
+## Classic & Abstract Strategy Games
+
+*Timeless head-to-head board games!*
+
+* [Checkers / Draughts (Next Checkers Move)](https://nextcheckersmove.com/play.html) - (2) Create private room and share a link, no sign up involved. Supports 10 international variants (8x8 American, Shashki, Brazilian Damas, 10x10 International, Turkish Dama).
 
 ## Contributing
 
